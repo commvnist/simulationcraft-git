@@ -1,0 +1,33 @@
+pkgbase = simulationcraft-git
+	pkgdesc = Tool to explore World of Warcraft combat mechanics
+	pkgver = 1205.01.r70050.g594c403b20
+	pkgrel = 1
+	url = https://github.com/simulationcraft/simc
+	arch = x86_64
+	license = GPL-3.0-only
+	license = LGPL-3.0-only
+	license = MIT
+	license = BSD-2-Clause
+	license = BSD-3-Clause
+	license = BSL-1.0
+	license = Unlicense
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	depends = curl
+	depends = gcc-libs
+	depends = glibc
+	depends = qt6-base
+	depends = qt6-webengine
+	optdepends = qt6-wayland: native Wayland support for the Qt GUI
+	provides = simulationcraft
+	provides = simulationcraft-gui
+	conflicts = simulationcraft
+	conflicts = simulationcraft-gui
+	options = !lto
+	source = git+https://github.com/simulationcraft/simc.git#branch=midnight
+	source = SimulationCraft.desktop
+	sha256sums = SKIP
+	sha256sums = b06b8dbb44122d37e558241cce48d2050d428030acf2aa68f34ed49544997614
+
+pkgname = simulationcraft-git

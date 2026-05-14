@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=SimulationCraft
+Comment=Simulate World of Warcraft combat mechanics
+Exec=SimulationCraft
+Icon=SimulationCraft
+Categories=Game;RolePlaying;
+Terminal=false
